@@ -1,5 +1,12 @@
 Änderungsprotokoll – WML Category Blog Module Control
 
+1.2.0 – 11.12.2026
+- Unterstützung für Menüeinträge vom Typ Kategorieblog und Kategorieliste.
+- Die bisherige Modulsteuerung über Modul-ID oder Modulposition bleibt erhalten.
+- Ausgewählte Module und Modulpositionen werden auf den zugehörigen Einzelbeiträgen ausgeblendet.
+- Die Kategorieübersichten bleiben unverändert.
+- Die bestehende Astroid-Bereinigung bleibt erhalten.
+
 1.1.0 – 11.12.2026
 - Regeln können einzelne Joomla-Module über ihre Modul-ID oder alle Module einer ausgewählten Modulposition steuern.
 - Das Modulpositionsfeld ist ein echtes Dropdown. Es beginnt mit „Keine“ und enthält die in den Manifesten installierter Frontend-Templates definierten Positionen. Zusätzlich werden bereits verwendete Frontend-Modulpositionen aus der Joomla-Datenbank ergänzt.
