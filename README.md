@@ -1,7 +1,7 @@
 # WML Category Blog Module Control
 
 **Joomla System Plugin · Version 1.1.0 · by WM-Loose Webdesign & Medien**
-
+![WML Category Blog Module Control – Joomla 6 Plugin](wml-category-blog-module-control.png)
 [Deutsch](#deutsch) · [English](#english)
 
 ---
