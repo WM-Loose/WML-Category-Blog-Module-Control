@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<form>
+<form addfieldprefix="Joomla\Plugin\System\WmModuleControl\Field">
     <fieldset>
         <field
             name="module_id"
@@ -7,8 +7,15 @@
             label="PLG_SYSTEM_WMMODULECONTROL_MODULE_ID_LABEL"
             description="PLG_SYSTEM_WMMODULECONTROL_MODULE_ID_DESC"
             min="1"
-            required="true"
+            required="false"
             filter="integer"
+        />
+        <field
+            name="module_position"
+            type="modulepositions"
+            label="PLG_SYSTEM_WMMODULECONTROL_MODULE_POSITION_LABEL"
+            description="PLG_SYSTEM_WMMODULECONTROL_MODULE_POSITION_DESC"
+            required="false"
         />
         <field
             name="menu_item_id"

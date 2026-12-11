@@ -1,6 +1,6 @@
 # WML Category Blog Module Control
 
-**Joomla System Plugin · Version 1.0.0 · by WM-Loose Webdesign & Medien**
+**Joomla System Plugin · Version 1.1.0 · by WM-Loose Webdesign & Medien**
 
 [Deutsch](#deutsch) · [English](#english)
 
@@ -10,47 +10,58 @@
 
 ### Zweck
 
-**WML Category Blog Module Control** steuert die Ausgabe ausgewählter Joomla-Module in Verbindung mit einem Kategorieblog.
+**WML Category Blog Module Control** steuert die Ausgabe ausgewählter Joomla-Module und ganzer Modulpositionen in Verbindung mit einem Kategorieblog.
 
-Ein konfiguriertes Modul bleibt auf der Kategorieblog-Übersicht sichtbar. Auf Einzelbeitragsseiten wird seine Ausgabe unterdrückt, wenn Joomla dort dieselbe Menü-ID wie beim konfigurierten Kategorieblog verwendet.
+Konfigurierte Module oder Modulpositionen bleiben auf der Kategorieblog-Übersicht sichtbar. Auf den zugehörigen Einzelbeitragsseiten wird ihre Ausgabe unterdrückt, wenn Joomla dort dieselbe Menü-ID wie beim konfigurierten Kategorieblog verwendet.
 
-Das Plugin ist bewusst auf diese eine Aufgabe beschränkt: einfach konfigurieren, keine zusätzlichen Menüs und keine manuelle CSS-Ausblendung.
+Das Plugin ermöglicht damit eine gezielte Steuerung der Modulausgabe, ohne zusätzliche Menüpunkte oder manuelle CSS-Ausblendungen.
 
 ### Funktionen
 
-- Zuordnung über Joomla-Modul-ID und Kategorieblog-Menüeintrag.
-- Mehrere Modulzuordnungen möglich.
+- Steuerung einzelner Joomla-Module über ihre Modul-ID.
+- Steuerung sämtlicher Module einer ausgewählten Modulposition.
+- Auswahl der Modulposition über ein Dropdown.
+- Berücksichtigung der in installierten Frontend-Templates definierten Modulpositionen sowie bereits verwendeter Frontend-Modulpositionen.
+- Mehrere Regeln können angelegt werden.
 - Die Menüauswahl ist auf veröffentlichte Menüeinträge des Typs **Beiträge → Kategorieblog** beschränkt.
-- Das Modul bleibt auf der Kategorieblog-Ansicht sichtbar.
-- Das Modul wird auf Einzelbeiträgen mit derselben Menü-ID ausgeblendet.
+- Konfigurierte Module und Modulpositionen bleiben auf der Kategorieblog-Übersicht sichtbar.
+- Die Ausgabe wird auf den zugehörigen Einzelbeitragsseiten ausgeblendet.
+- Leere Astroid-Modulpositionscontainer werden entfernt.
+- Leere Astroid-Spalten werden entfernt, wenn sie keine weiteren Inhalte enthalten.
+- Verbleibende Astroid-Spalten werden in Desktop-Layouts proportional verbreitert.
 - Deutsche und englische Backend-Texte.
 
 ### Voraussetzungen
 
-- Joomla 5.x oder Joomla 6.x
+- Joomla 6.x
 - Ein Joomla-Menüeintrag vom Typ **Beiträge → Kategorieblog**
-- Ein Modul, das diesem Menüeintrag regulär zugewiesen ist
+- Ein Modul oder eine Modulposition, die dem Kategorieblog zugeordnet ist
+- Für die automatische Bereinigung und Anpassung der Spalten: Astroid Framework
 
-Das Plugin wurde für Joomla 6.2.x bereitgestellt. Andere Joomla-Versionen sollten vor dem produktiven Einsatz geprüft werden.
+Das Plugin wurde mit Joomla 6 und dem Astroid Framework getestet. Andere Template-Frameworks können die Modulsteuerung nutzen; die spezielle Bereinigung und Anpassung der Astroid-Spalten ist auf die entsprechende Astroid-Struktur ausgelegt.
 
 ### Installation
 
-1. Das Installationspaket `plg_system_wml_category_blog_module_control_v1.0.0.zip` über **System → Installieren → Erweiterungen** installieren.
+1. Das Installationspaket `plg_system_wml_category_blog_module_control_v1.1.0.zip` über **System → Installieren → Erweiterungen** installieren.
 2. Unter **System → Plugins** das Plugin **WML Category Blog Module Control** öffnen und aktivieren.
-3. Unter **Kategorieblog-Regeln** eine Zuordnung hinzufügen.
-4. Die Joomla-Modul-ID eintragen.
+3. Unter **Kategorieblog-Regeln** eine neue Regel hinzufügen.
+4. Entweder die ID eines einzelnen Joomla-Moduls eintragen oder eine Modulposition auswählen.
 5. Den passenden Kategorieblog-Menüeintrag auswählen.
 6. Das Modul wie gewohnt dem Kategorieblog-Menüeintrag zuweisen und die Einstellungen speichern.
-7. Cache leeren und die Kategorieblog- sowie Einzelbeitragsansicht prüfen.
+7. Cache leeren und sowohl die Kategorieblog- als auch die Einzelbeitragsansicht prüfen.
 
 ### Funktionsweise und Hinweise
 
 - Das Plugin arbeitet im Frontend und bei `com_content`.
-- Auf der Kategorieansicht (`view=category`) wird die Modulausgabe nicht verändert.
-- Auf anderen `com_content`-Ansichten wird die Ausgabe des konfigurierten Moduls unterdrückt, wenn die konfigurierte Menü-ID aktiv ist.
+- Auf der Kategorieblog-Ansicht wird die Modulausgabe nicht verändert.
+- Auf den zugehörigen Einzelbeitragsseiten wird die Ausgabe der konfigurierten Module beziehungsweise Modulpositionen unterdrückt.
+- Pro Regel wird entweder eine Modul-ID oder eine Modulposition festgelegt.
+- Bei einer Modul-ID wird nur das betreffende Modul ausgeblendet.
+- Bei einer Modulposition werden alle Module dieser Position ausgeblendet.
 - Das Plugin ändert weder Menü- noch Modulzuweisungen und löscht keine Inhalte.
 - Die Wirkung hängt davon ab, dass Joomla auf der Einzelbeitragsseite die Menü-ID des Kategorieblogs übernimmt.
-- Vor dem produktiven Einsatz sollte die Konfiguration mit einer einzelnen Modulregel getestet werden.
+- Leere Astroid-Positionscontainer und dadurch leere Spalten werden im Frontend bereinigt. Enthält eine Spalte noch weitere Inhalte, bleibt sie bestehen.
+- Vor dem produktiven Einsatz sollte die Konfiguration mit einer einzelnen Regel getestet werden.
 
 ### Änderungsprotokoll
 
@@ -62,35 +73,42 @@ Siehe [CHANGELOG_DE.txt](CHANGELOG_DE.txt) und [CHANGELOG_EN.txt](CHANGELOG_EN.t
 
 ### Purpose
 
-**WML Category Blog Module Control** controls the output of selected Joomla modules in connection with a category blog menu item.
+**WML Category Blog Module Control** controls the output of selected Joomla modules and entire module positions in connection with a category blog.
 
-A configured module remains visible on the category blog overview. Its output is suppressed on individual article pages when Joomla uses the same menu item ID as the configured category blog.
+Configured modules or module positions remain visible on the category blog overview. Their output is suppressed on the corresponding individual article pages when Joomla uses the same menu item ID as the configured category blog.
 
-The plugin deliberately focuses on this single task: straightforward configuration without additional menu items or manual CSS hiding.
+The plugin provides targeted control over module output without requiring additional menu items or manual CSS hiding.
 
 ### Features
 
-- Mapping by Joomla module ID and category blog menu item.
-- Multiple module mappings are supported.
+- Control individual Joomla modules by module ID.
+- Control all modules assigned to a selected module position.
+- Select module positions using a dropdown field.
+- Includes positions defined in installed frontend template manifests as well as frontend module positions already in use.
+- Multiple rules are supported.
 - The menu selector is limited to published menu items of type **Articles → Category Blog**.
-- The module remains visible on the category blog view.
-- The module is hidden on individual articles using the same menu item ID.
-- German and English backend language strings.
+- Configured modules and module positions remain visible on the category blog overview.
+- Their output is hidden on the corresponding individual article pages.
+- Empty Astroid module-position wrappers are removed.
+- Empty Astroid columns are removed when they contain no remaining content.
+- Remaining Astroid columns are proportionally expanded in desktop layouts.
+- German and English backend language files.
 
 ### Requirements
 
-- Joomla 5.x or Joomla 6.x
+- Joomla 6.x
 - A Joomla menu item of type **Articles → Category Blog**
-- A module normally assigned to that menu item
+- A module or module position assigned to the category blog
+- Astroid Framework for automatic cleanup and column adjustment
 
-The plugin package was prepared for Joomla 6.2.x. Other Joomla versions should be tested before production use.
+The plugin has been tested with Joomla 6 and the Astroid Framework. Other template frameworks can use the module visibility control; the specific cleanup and adjustment of columns is designed for the corresponding Astroid structure.
 
 ### Installation
 
-1. Install `plg_system_wml_category_blog_module_control_v1.0.0.zip` via **System → Install → Extensions**.
+1. Install `plg_system_wml_category_blog_module_control_v1.1.0.zip` via **System → Install → Extensions**.
 2. Open **System → Plugins**, find **WML Category Blog Module Control**, and enable it.
-3. Under **Category blog rules**, add a mapping.
-4. Enter the Joomla module ID.
+3. Under **Category blog rules**, add a new rule.
+4. Either enter the ID of an individual Joomla module or select a module position.
 5. Select the relevant category blog menu item.
 6. Keep the module assigned to the category blog menu item as usual, then save the settings.
 7. Clear the cache and test both the category blog and individual article views.
@@ -98,11 +116,15 @@ The plugin package was prepared for Joomla 6.2.x. Other Joomla versions should b
 ### Behaviour and notes
 
 - The plugin runs on the frontend and for `com_content`.
-- The category view (`view=category`) is not modified.
-- On other `com_content` views, output from the configured module is suppressed when the configured menu item ID is active.
+- The category blog view is not modified.
+- On the corresponding individual article pages, output from configured modules or module positions is suppressed.
+- Each rule uses either a module ID or a module position.
+- When a module ID is specified, only that module is hidden.
+- When a module position is specified, all modules assigned to that position are hidden.
 - The plugin does not change menu or module assignments and does not delete content.
 - The behaviour depends on Joomla carrying over the category blog menu item ID to the individual article page.
-- Test the configuration with a single module rule before using it in production.
+- Empty Astroid module-position wrappers and resulting empty columns are cleaned up in the frontend. A column containing other content remains in place.
+- Test the configuration with a single rule before using it in production.
 
 ### Changelog
 
@@ -116,6 +138,7 @@ See [CHANGELOG_EN.txt](CHANGELOG_EN.txt) and [CHANGELOG_DE.txt](CHANGELOG_DE.txt
 - `services/`, `src/`, `forms/`, `language/` – plugin source files
 - `CHANGELOG_DE.txt`, `CHANGELOG_EN.txt` – release history
 - `README.txt` – short package notes
+- `release/` – installation packages
 
 ## License
 
