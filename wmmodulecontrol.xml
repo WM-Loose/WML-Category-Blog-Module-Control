@@ -4,7 +4,7 @@
     <author>WM-Loose Webdesign &amp; Medien</author>
     <license>GNU General Public License version 2 or later; see LICENSE</license>
     <creationDate>December 2026</creationDate>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <description>Steuert die Modulanzeige im Joomla-Kategorieblog und blendet ausgewählte Module auf den zugehörigen Einzelbeiträgen aus.</description>
     <namespace path="src">Joomla\Plugin\System\WmModuleControl</namespace>
     <files>
