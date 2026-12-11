@@ -1,5 +1,12 @@
 Changelog – WML Category Blog Module Control
 
+1.2.0 – 2026-12-11
+- Added support for Category List menu items alongside Category Blog menu items.
+- Existing module control by module ID or module position is retained.
+- Selected modules and module positions are hidden on the corresponding individual article pages.
+- Category overview pages remain unchanged.
+- Existing Astroid cleanup is retained.
+
 1.1.0 – 2026-12-11
 - Rules can control individual Joomla modules by module ID or all modules assigned to a selected module position.
 - The module position field is a dropdown. It starts with "None" and includes positions defined in the manifests of installed frontend templates. Existing frontend module positions from the Joomla database are also added.
