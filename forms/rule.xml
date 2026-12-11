@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset>
+        <field
+            name="module_id"
+            type="number"
+            label="PLG_SYSTEM_WMMODULECONTROL_MODULE_ID_LABEL"
+            description="PLG_SYSTEM_WMMODULECONTROL_MODULE_ID_DESC"
+            min="1"
+            required="true"
+            filter="integer"
+        />
+        <field
+            name="menu_item_id"
+            type="sql"
+            label="PLG_SYSTEM_WMMODULECONTROL_MENU_ITEM_LABEL"
+            description="PLG_SYSTEM_WMMODULECONTROL_MENU_ITEM_DESC"
+            query="SELECT id, title FROM #__menu WHERE client_id = 0 AND published = 1 AND type = 'component' AND link LIKE '%option=com_content%' AND link LIKE '%view=category%' AND link LIKE '%layout=blog%' ORDER BY title ASC"
+            key_field="id"
+            value_field="title"
+            required="true"
+        />
+    </fieldset>
+</form>

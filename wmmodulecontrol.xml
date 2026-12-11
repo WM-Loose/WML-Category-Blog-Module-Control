@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>WML Category Blog Module Control</name>
+    <author>WM-Loose Webdesign &amp; Medien</author>
+    <license>GNU General Public License version 2 or later; see LICENSE</license>
+    <creationDate>December 2026</creationDate>
+    <version>1.0.0</version>
+    <description>Steuert die Modulanzeige im Joomla-Kategorieblog und blendet ausgewählte Module auf den zugehörigen Einzelbeiträgen aus.</description>
+    <namespace path="src">Joomla\Plugin\System\WmModuleControl</namespace>
+    <files>
+        <folder plugin="wmmodulecontrol">services</folder>
+        <folder>src</folder>
+        <folder>forms</folder>
+    </files>
+    <languages>
+        <language tag="de-DE">language/de-DE/plg_system_wmmodulecontrol.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_wmmodulecontrol.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic" label="PLG_SYSTEM_WMMODULECONTROL_FIELDSET_RULES">
+                <field
+                    name="usage_note"
+                    type="note"
+                    label="PLG_SYSTEM_WMMODULECONTROL_USAGE_TITLE"
+                    description="PLG_SYSTEM_WMMODULECONTROL_USAGE_DESC"
+                    class="alert alert-info"
+                />
+                <field
+                    name="rules"
+                    type="subform"
+                    label="PLG_SYSTEM_WMMODULECONTROL_RULES_LABEL"
+                    description="PLG_SYSTEM_WMMODULECONTROL_RULES_DESC"
+                    multiple="true"
+                    layout="joomla.form.field.subform.repeatable-table"
+                    formsource="plugins/system/wmmodulecontrol/forms/rule.xml"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

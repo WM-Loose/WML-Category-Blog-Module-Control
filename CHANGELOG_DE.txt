@@ -1,0 +1,8 @@
+Änderungsprotokoll – WML Category Blog Module Control
+
+1.0.0 – 10.12.2026
+- Erstveröffentlichung des Joomla-System-Plugins.
+- Konfigurierbare Zuordnungen aus Modul-ID und Kategorieblog-Menüeintrag.
+- Die Menüauswahl zeigt ausschließlich veröffentlichte Menüeinträge vom Typ „Beiträge → Kategorieblog“; die URL-Parameter werden unabhängig von ihrer Reihenfolge geprüft.
+- Ausblenden ausgewählter Module auf Einzelbeitragsseiten, die die Menü-ID des Kategorieblogs übernehmen.
+- Deutsches und englisches Backend mit Verwendungshinweisen.

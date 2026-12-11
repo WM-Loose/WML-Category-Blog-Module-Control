@@ -1,0 +1,8 @@
+Changelog – WML Category Blog Module Control
+
+1.0.0 – 2026-12-10
+- Initial release of the Joomla system plugin.
+- Configurable mappings using a module ID and category blog menu item.
+- The menu selector lists only published menu items of type “Articles → Category Blog”.
+- Hides selected modules on individual article pages inheriting the category blog menu item ID.
+- German and English backend language files with usage instructions.

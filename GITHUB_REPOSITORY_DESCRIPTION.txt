@@ -1,0 +1,13 @@
+Deutsch:
+Joomla-System-Plugin: Steuert die Anzeige ausgewählter Module im Kategorieblog und blendet sie auf zugehörigen Einzelbeiträgen aus.
+
+English:
+Joomla system plugin to control selected module visibility on category blog pages and hide modules on related individual article pages.
+
+Suggested repository name:
+wml-category-blog-module-control
+
+Suggested GitHub topics:
+joomla, joomla-plugin, joomla-system-plugin, category-blog, module-control, wm-loose
+
+License: GPL-2.0-or-later
