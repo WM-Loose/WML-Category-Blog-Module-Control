@@ -1,22 +1,7 @@
-Änderungsprotokoll – WML Category Blog Module Control
-
-1.2.0 – 11.12.2026
-- Unterstützung für Menüeinträge vom Typ Kategorieblog und Kategorieliste.
-- Die bisherige Modulsteuerung über Modul-ID oder Modulposition bleibt erhalten.
-- Ausgewählte Module und Modulpositionen werden auf den zugehörigen Einzelbeiträgen ausgeblendet.
-- Die Kategorieübersichten bleiben unverändert.
-- Die bestehende Astroid-Bereinigung bleibt erhalten.
-
-1.1.0 – 11.12.2026
-- Regeln können einzelne Joomla-Module über ihre Modul-ID oder alle Module einer ausgewählten Modulposition steuern.
-- Das Modulpositionsfeld ist ein echtes Dropdown. Es beginnt mit „Keine“ und enthält die in den Manifesten installierter Frontend-Templates definierten Positionen. Zusätzlich werden bereits verwendete Frontend-Modulpositionen aus der Joomla-Datenbank ergänzt.
-- Konfigurierte Module und Modulpositionen werden auf den zugehörigen Einzelbeiträgen ausgeblendet.
-- Leere Astroid-Modulpositionscontainer werden entfernt.
-- Eine Astroid-Spalte wird nur entfernt, wenn sie keine weiteren Inhalte enthält. Verbleibende Spalten werden auf Desktop-Layouts proportional verbreitert.
-- Die Anzeige im Kategorieblog und die bisherige Steuerung einzelner Module über die Modul-ID bleiben erhalten.
-
-1.0.0 – 10.12.2026
-- Erstveröffentlichung des Joomla-System-Plugins.
-- Konfigurierbare Zuordnungen aus Modul-ID und Kategorieblog-Menüeintrag.
-- Ausblenden ausgewählter Module auf Einzelbeitragsseiten, die die Menü-ID des Kategorieblogs übernehmen.
-- Deutsches und englisches Backend mit Verwendungshinweisen.
+Version 2.0.0 – Finale Veröffentlichung
+- Finale Veröffentlichung der bewährten Plugin-Version 1.6.0 unter der Versionsnummer 2.0.0.
+- Enthält die aufklappbare, grafische Konfigurationsübersicht im Plugin-Backend.
+- Zeigt je Modulzuordnung die verknüpften Kategorie-Menüeinträge, ausgeblendeten Module und Modulpositionen.
+- Stellt Beitragsausnahmen und die jeweils wieder eingeblendeten Module/Positionen separat dar.
+- Die Übersicht liest die vorhandenen Einstellungen ausschließlich aus und verändert nicht die Plugin-Logik.
+- Die bestehende Menüzuordnung, Beitragsausnahmen und gespeicherten Einstellungen bleiben unverändert.
