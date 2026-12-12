@@ -1,6 +1,6 @@
 # WML Category Blog Module Control
 
-**Joomla System Plugin · Version 1.2.0 · by WM-Loose Webdesign & Medien**
+**Joomla System Plugin · Version 2.0.0 · by WM-Loose Webdesign & Medien**
 
 ![WML Category Blog Module Control – Joomla 6 Plugin](wml-category-blog-module-control.png)
 
@@ -14,7 +14,7 @@
 
 **WML Category Blog Module Control** steuert die Ausgabe ausgewählter Joomla-Module und ganzer Modulpositionen in Verbindung mit Kategorieblog- und Kategorielisten-Menüeinträgen.
 
-Konfigurierte Module oder Modulpositionen bleiben auf den Kategorieübersichten sichtbar. Auf den zugehörigen Einzelbeitragsseiten wird ihre Ausgabe unterdrückt, wenn Joomla dort dieselbe Menü-ID wie beim konfigurierten Kategorie-Menüeintrag verwendet.
+Konfigurierte Module oder Modulpositionen bleiben auf den Kategorieübersichten sichtbar. Auf den zugehörigen Einzelbeitragsseiten wird ihre Ausgabe unterdrückt, wenn Joomla dort dieselbe Menü-ID wie beim konfigurierten Kategorie-Menüeintrag verwendet. Zusätzlich können einzelne Beiträge gezielt von den Regeln ausgenommen werden.
 
 ### Funktionen
 
@@ -25,8 +25,15 @@ Konfigurierte Module oder Modulpositionen bleiben auf den Kategorieübersichten 
 - Mehrere Regeln können angelegt werden.
 - Die Menüauswahl umfasst veröffentlichte Menüeinträge vom Typ **Beiträge → Kategorieblog** und **Beiträge → Kategorieliste**.
 - Kategorieübersichten bleiben unverändert; konfigurierte Module und Modulpositionen werden auf den zugehörigen Einzelbeitragsseiten ausgeblendet.
+- **Beitragsausnahmen:** Einzelne Beiträge können gezielt von der Modulsteuerung ausgeschlossen werden.
+- **Modul-Ausnahmen für Beiträge:** Auf ausgewählten Beiträgen können zuvor ausgeblendete Module oder Modulpositionen wieder eingeblendet werden.
+- **Grafische, aufklappbare Konfigurationsübersicht:** Menüzuordnungen, ausgeschlossene Module und Modulpositionen sowie Beitragsausnahmen und wieder eingeblendete Module sind übersichtlich einsehbar.
 - Leere Astroid-Modulpositionscontainer und tatsächlich leere Astroid-Spalten werden bereinigt; verbleibende Spalten werden in Desktop-Layouts proportional verbreitert.
 - Deutsche und englische Backend-Texte.
+
+### Bedienkonzept
+
+Das Plugin wurde bewusst so gestaltet, dass die Konfiguration möglichst einfach und intuitiv bleibt. Die aufklappbare Übersicht sorgt zugleich für Transparenz: Auch Anwender ohne spezielle technische Kenntnisse können die vorhandenen Zuordnungen und Regeln nachvollziehen und ihre Einstellungen übersichtlich verwalten.
 
 ### Voraussetzungen
 
@@ -37,11 +44,12 @@ Konfigurierte Module oder Modulpositionen bleiben auf den Kategorieübersichten 
 
 ### Installation
 
-1. Das Installationspaket `plg_system_wml_category_blog_module_control_v1.2.0.zip` über **System → Installieren → Erweiterungen** installieren.
+1. Das Installationspaket `plg_system_wml_category_blog_module_control_v2.0.0.zip` über **System → Installieren → Erweiterungen** installieren.
 2. Unter **System → Plugins** das Plugin **WML Category Blog Module Control** aktivieren.
 3. Eine Regel hinzufügen und entweder eine Modul-ID oder eine Modulposition festlegen.
 4. Den passenden Kategorieblog- oder Kategorielisten-Menüeintrag auswählen.
-5. Cache leeren und Kategorieübersicht sowie zugehörige Einzelbeitragsseiten prüfen.
+5. Bei Bedarf Beitragsausnahmen konfigurieren.
+6. Cache leeren und Kategorieübersicht sowie zugehörige Einzelbeitragsseiten prüfen.
 
 Das Update kann direkt über die bestehende Installation erfolgen. Der Plugin-Elementname bleibt `wmmodulecontrol`.
 
@@ -57,7 +65,7 @@ Siehe [CHANGELOG_DE.txt](CHANGELOG_DE.txt) und [CHANGELOG_EN.txt](CHANGELOG_EN.t
 
 **WML Category Blog Module Control** controls selected Joomla modules and entire module positions in connection with Category Blog and Category List menu items.
 
-Configured modules and positions remain visible on category overview pages. Their output is suppressed on the corresponding individual article pages when Joomla uses the same menu item ID as the configured category menu item.
+Configured modules and positions remain visible on category overview pages. Their output is suppressed on the corresponding individual article pages when Joomla uses the same menu item ID as the configured category menu item. Individual articles can also be specifically excluded from the control rules.
 
 ### Features
 
@@ -68,8 +76,15 @@ Configured modules and positions remain visible on category overview pages. Thei
 - Multiple rules are supported.
 - The menu selector includes published **Articles → Category Blog** and **Articles → Category List** menu items.
 - Category overview pages remain unchanged; configured modules and positions are hidden on the corresponding individual article pages.
+- **Article exclusions:** Individual articles can be specifically excluded from the module control rules.
+- **Article-specific module exceptions:** Modules or module positions that are normally hidden can be made visible again on selected articles.
+- **Graphical, expandable configuration overview:** Menu assignments, excluded modules and module positions, article exclusions, and modules made visible again are presented in a clear overview.
 - Empty Astroid module-position wrappers and genuinely empty Astroid columns are cleaned up; remaining columns are proportionally expanded in desktop layouts.
 - German and English backend language files.
+
+### Design approach
+
+The plugin is deliberately designed to be as simple and intuitive as possible. Its expandable overview provides transparency at the same time, allowing everyday Joomla users to understand the configured assignments and rules and manage their settings without unnecessary complexity.
 
 ### Requirements
 
@@ -80,11 +95,12 @@ Configured modules and positions remain visible on category overview pages. Thei
 
 ### Installation
 
-1. Install `plg_system_wml_category_blog_module_control_v1.2.0.zip` via **System → Install → Extensions**.
+1. Install `plg_system_wml_category_blog_module_control_v2.0.0.zip` via **System → Install → Extensions**.
 2. Open **System → Plugins** and enable **WML Category Blog Module Control**.
 3. Add a rule and specify either a module ID or a module position.
 4. Select the relevant Category Blog or Category List menu item.
-5. Clear the cache and test the category overview and corresponding individual article pages.
+5. Configure article exceptions as required.
+6. Clear the cache and test the category overview and corresponding individual article pages.
 
 The package can be installed directly over the existing version. The plugin element name remains `wmmodulecontrol`.
 
