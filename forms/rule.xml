@@ -1,31 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <form addfieldprefix="Joomla\Plugin\System\WmModuleControl\Field">
     <fieldset>
-        <field
-            name="module_id"
-            type="number"
-            label="PLG_SYSTEM_WMMODULECONTROL_MODULE_ID_LABEL"
-            description="PLG_SYSTEM_WMMODULECONTROL_MODULE_ID_DESC"
-            min="1"
-            required="false"
-            filter="integer"
-        />
-        <field
-            name="module_position"
-            type="modulepositions"
-            label="PLG_SYSTEM_WMMODULECONTROL_MODULE_POSITION_LABEL"
-            description="PLG_SYSTEM_WMMODULECONTROL_MODULE_POSITION_DESC"
-            required="false"
-        />
-        <field
-            name="menu_item_id"
-            type="sql"
-            label="PLG_SYSTEM_WMMODULECONTROL_MENU_ITEM_LABEL"
-            description="PLG_SYSTEM_WMMODULECONTROL_MENU_ITEM_DESC"
+        <field name="modules" type="sql" label="PLG_SYSTEM_WMMODULECONTROL_MODULES_LABEL" class="wml-rule-modules" description="PLG_SYSTEM_WMMODULECONTROL_MODULES_DESC"
+            query="SELECT id, CONCAT(title, ' (', id, ')') AS module_title FROM #__modules WHERE client_id = 0 AND published = 1 ORDER BY title"
+            key_field="id" value_field="module_title" multiple="true" filter="intarray" layout="joomla.form.field.list-fancy-select" />
+        <field name="positions" type="subform" label="PLG_SYSTEM_WMMODULECONTROL_POSITIONS_LABEL" class="wml-rule-positions" description="PLG_SYSTEM_WMMODULECONTROL_POSITIONS_DESC"
+            formsource="plugins/system/wmmodulecontrol/forms/position.xml" multiple="true" layout="joomla.form.field.subform.repeatable" min="0" max="50" buttons="add,remove,move" />
+        <field name="menu_items" type="sql" label="PLG_SYSTEM_WMMODULECONTROL_MENU_ITEMS_LABEL" class="wml-rule-menus" description="PLG_SYSTEM_WMMODULECONTROL_MENU_ITEMS_DESC"
             query="SELECT id, title FROM #__menu WHERE client_id = 0 AND published = 1 AND type = 'component' AND link LIKE '%option=com_content%' AND link LIKE '%view=category%' ORDER BY title ASC"
-            key_field="id"
-            value_field="title"
-            required="true"
-        />
+            key_field="id" value_field="title" multiple="true" filter="intarray" layout="joomla.form.field.list-fancy-select"  />
+        <field name="article_exclusions" type="articleexclusions" label="PLG_SYSTEM_WMMODULECONTROL_ARTICLE_EXCLUSIONS_LABEL" description="PLG_SYSTEM_WMMODULECONTROL_ARTICLE_EXCLUSIONS_DESC" multiple="true" filter="intarray" layout="joomla.form.field.list-fancy-select" />
+        <field name="restore_targets" type="restoretargets" label="PLG_SYSTEM_WMMODULECONTROL_RESTORE_TARGETS_LABEL" description="PLG_SYSTEM_WMMODULECONTROL_RESTORE_TARGETS_DESC" multiple="true" layout="joomla.form.field.list-fancy-select" />
+        <!-- Legacy setting retained for compatibility with saved v1.4.1 configurations. -->
+        <field name="exceptions" type="hidden" />
+        <!-- Hidden legacy fields keep existing v1.0–1.2 settings readable during an upgrade. -->
+        <field name="module_id" type="hidden" filter="integer" />
+        <field name="module_position" type="hidden" />
+        <field name="menu_item_id" type="hidden" filter="integer" />
+        <field name="menuitem" type="hidden" filter="integer" />
     </fieldset>
 </form>
