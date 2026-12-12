@@ -1,15 +1,9 @@
-WML Category Blog Module Control 1.2.0
+WML Category Blog Module Control 2.0.0
 
-Joomla System Plugin
+Joomla System Plugin by WM-Loose Webdesign & Medien.
 
-New in 1.2.0:
-- Supports both Category Blog and Category List menu items.
-- Rules can target individual Joomla modules by module ID or all modules in a selected module position.
-- On related individual article pages, configured modules and positions are suppressed.
-- Existing Astroid cleanup remains in place.
-- Category Blog and Category List overview pages remain unchanged.
+Final release 2.0.0. This release contains the established functionality of version 1.6.0, including the expandable, read-only visual configuration overview. It displays the linked Category Blog/List menu items, hidden modules and positions, article exceptions, and the modules/positions restored for those articles.
 
-Installation:
-Install this ZIP via System -> Install -> Extensions. The existing plugin can be updated directly; its plugin element name remains wmmodulecontrol.
+The overview is informational only. The existing menu-based visibility logic and saved settings are unchanged.
 
-For each rule, enter a module ID or select a module position, then select the related Category Blog or Category List menu item. “Keine” means that no module position is selected.
+Installation: Install the ZIP via System -> Install -> Extensions. Back up the site before updating.
