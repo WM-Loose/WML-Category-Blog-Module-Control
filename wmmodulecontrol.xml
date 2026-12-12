@@ -4,8 +4,8 @@
     <author>WM-Loose Webdesign &amp; Medien</author>
     <license>GNU General Public License version 2 or later; see LICENSE</license>
     <creationDate>December 2026</creationDate>
-    <version>1.2.0</version>
-    <description>Steuert die Modulanzeige bei Kategorieblog- und Kategorielisten-Menüeinträgen und blendet ausgewählte Module oder Modulpositionen auf den zugehörigen Einzelbeiträgen aus.</description>
+    <version>2.0.0</version>
+    <description>Steuert die Sichtbarkeit von Joomla-Modulen anhand ausgewählter Kategorie-Blog- und Kategorie-Listen-Menüeinträge, inklusive beitragsbezogener Ausnahmen zur Wiederanzeige einzelner Module und Modulpositionen.</description>
     <namespace path="src">Joomla\Plugin\System\WmModuleControl</namespace>
     <files>
         <folder plugin="wmmodulecontrol">services</folder>
@@ -18,9 +18,9 @@
     </languages>
     <config>
         <fields name="params">
-            <fieldset name="basic" label="PLG_SYSTEM_WMMODULECONTROL_FIELDSET_RULES">
+            <fieldset name="basic" label="PLG_SYSTEM_WMMODULECONTROL_FIELDSET_RULES" addfieldprefix="Joomla\Plugin\System\WmModuleControl\Field">
                 <field name="usage_note" type="note" label="PLG_SYSTEM_WMMODULECONTROL_USAGE_TITLE" description="PLG_SYSTEM_WMMODULECONTROL_USAGE_DESC" class="alert alert-info" />
-                <field name="rules" type="subform" label="PLG_SYSTEM_WMMODULECONTROL_RULES_LABEL" description="PLG_SYSTEM_WMMODULECONTROL_RULES_DESC" multiple="true" layout="joomla.form.field.subform.repeatable-table" formsource="plugins/system/wmmodulecontrol/forms/rule.xml" />
+                <field name="rules" type="wmlrules" label="PLG_SYSTEM_WMMODULECONTROL_RULES_LABEL" description="" multiple="true" layout="joomla.form.field.subform.repeatable" class="wml-rules-field" formsource="plugins/system/wmmodulecontrol/forms/rule.xml" />
             </fieldset>
         </fields>
     </config>
