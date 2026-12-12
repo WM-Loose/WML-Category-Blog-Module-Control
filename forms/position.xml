@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+    <fieldset name="position" addfieldprefix="Joomla\Component\Modules\Administrator\Field">
+        <field name="position" type="ModulesPosition" label="PLG_SYSTEM_WMMODULECONTROL_POSITION_LABEL" description="PLG_SYSTEM_WMMODULECONTROL_POSITION_DESC" client="site" />
+    </fieldset>
+</form>
