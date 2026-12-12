@@ -10,6 +10,14 @@
 
 ## Deutsch
 
+### Download und Installation
+
+**Wichtig:** Das offizielle Joomla-Installationspaket findest du unter [Releases – Version 2.0.0](https://github.com/WM-Loose/WML-Category-Blog-Module-Control/releases/latest).
+
+Bitte lade dort die ZIP-Datei unter **Assets** herunter und installiere sie über **System → Installieren → Erweiterungen**.
+
+Der Download über **Code → Download ZIP** enthält den gesamten Repository-Inhalt und ist nicht der vorgesehene Download für die Plugin-Installation.
+
 ### Zweck
 
 **WML Category Blog Module Control** steuert die Ausgabe ausgewählter Joomla-Module und ganzer Modulpositionen in Verbindung mit Kategorieblog- und Kategorielisten-Menüeinträgen.
@@ -60,6 +68,14 @@ Siehe [CHANGELOG_DE.txt](CHANGELOG_DE.txt) und [CHANGELOG_EN.txt](CHANGELOG_EN.t
 ---
 
 ## English
+
+### Download and Installation
+
+**Important:** The official Joomla installation package is available under [Releases – Version 2.0.0](https://github.com/WM-Loose/WML-Category-Blog-Module-Control/releases/latest).
+
+Download the ZIP file listed under **Assets** and install it via **System → Install → Extensions**.
+
+The **Code → Download ZIP** option contains the entire repository and is not the recommended download for installing the plugin.
 
 ### Purpose
 
